@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday, Lili 🌷</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,700&family=Noto+Serif+Bengali:wght@400;500;600&display=swap">
+<style>
+:root{--cream:#f7efdd;--soft:#b9c3e0;--rose:#ff8fb0;--gold:#ffd56b;--edge:rgba(255,213,107,.32);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Serif Bengali",Georgia,serif;color:var(--cream);background:#070d1f;-webkit-font-smoothing:antialiased}
+body.lock{overflow:hidden}
+.bg{position:fixed;inset:0;z-index:0;background:radial-gradient(90% 38% at 50% 100%,rgba(255,143,176,.2),transparent),linear-gradient(180deg,#070d1f 0%,#0f1d3a 58%,#1b2a52 100%)}
+.stars{position:fixed;inset:0;z-index:0;pointer-events:none}
+.stars i{position:absolute;border-radius:50%;background:#fff;opacity:.15;animation:tw 3s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.95}}
+.moon{position:fixed;z-index:0;top:calc(env(safe-area-inset-top,0px) + 7%);right:11%;width:64px;height:64px;border-radius:50%;background:radial-gradient(circle at 35% 32%,#fffdf0,#f3eac3 55%,#d9cc97);box-shadow:0 0 50px 16px rgba(247,239,221,.22),0 0 160px 50px rgba(185,195,224,.12)}
+.hills{position:fixed;left:0;right:0;bottom:0;width:100%;height:24vh;z-index:1;pointer-events:none}
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:20;pointer-events:none}
+main{position:relative;z-index:2;max-width:560px;margin:0 auto;padding:60px 22px 110px;text-align:center}
+@keyframes fadein{to{opacity:1}}
+@keyframes hb{0%,100%{transform:scale(1)}15%{transform:scale(1.2)}30%{transform:scale(1)}45%{transform:scale(1.14)}}
+
+#gate{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;padding:calc(env(safe-area-inset-top,0px) + 20px) 28px calc(env(safe-area-inset-bottom,0px) + 20px);text-align:center;transition:opacity .9s,visibility .9s}
+#gate.gone{opacity:0;visibility:hidden}
+#gate p{margin:0;font-size:1.3rem;line-height:1.8;max-width:17em}
+.bud{width:120px;height:160px;overflow:visible;animation:br 3.2s ease-in-out infinite;filter:drop-shadow(0 0 22px rgba(255,143,176,.55))}
+@keyframes br{50%{transform:scale(1.06) translateY(-4px)}}
+.btn{font:600 1.08rem "Noto Serif Bengali",Georgia,serif;color:#2a1030;border:0;border-radius:999px;padding:14px 32px;background:linear-gradient(135deg,#ffd0e0,#ffd56b);box-shadow:0 10px 34px rgba(255,143,176,.35);cursor:pointer;transition:transform .15s}
+.btn:active{transform:scale(.96)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+.t{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:700;font-size:clamp(2.6rem,12.5vw,4.6rem);line-height:1.1;margin:0;text-shadow:0 0 30px rgba(255,213,107,.35)}
+.w{display:inline-block;white-space:nowrap}.w+.w{margin-left:.3em}
+.l{display:inline-block;opacity:0;transform:translateY(.45em) rotate(5deg)}
+.open .l{animation:pop .9s cubic-bezier(.2,.9,.3,1.25) forwards;animation-delay:calc(var(--i)*65ms + .6s)}
+@keyframes pop{to{opacity:1;transform:none}}
+.nm{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:700;font-size:clamp(5.6rem,31vw,9.6rem);line-height:1;margin:.05em 0 0;padding:.04em .14em .1em;display:inline-block;background:linear-gradient(100deg,#ffd0e0,#ff8fb0 38%,#ffd56b 72%,#ffd0e0);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;opacity:0;filter:blur(14px) drop-shadow(0 0 0 transparent);letter-spacing:.22em}
+.open .nm{animation:fo 1.8s ease-out 1.7s forwards,sh 8s linear infinite}
+@keyframes fo{to{opacity:1;filter:blur(0) drop-shadow(0 0 22px rgba(255,143,176,.45));letter-spacing:.02em}}
+@keyframes sh{to{background-position:-200% 0}}
+.dt{margin:.5em 0 0;color:var(--soft);font-size:1.05rem;opacity:0}
+.open .dt{animation:fadein 1s 2.3s forwards}
+
+.lily{display:block;margin:26px auto 0;width:min(60vw,240px);height:auto;overflow:visible;opacity:0;-webkit-tap-highlight-color:transparent}
+.open .lily{animation:fadein 1.2s 2.2s forwards,sw 7s ease-in-out infinite alternate}
+@keyframes sw{from{transform:rotate(-1.5deg)}to{transform:rotate(1.5deg)}}
+.pt{transform-box:fill-box;transform-origin:50% 100%;transform:scale(.05);opacity:0}
+.open .pt{animation:bl 1.7s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(2.6s + var(--d))}
+@keyframes bl{0%{transform:scale(.05) rotate(-20deg);opacity:0}30%{opacity:1}100%{transform:scale(1) rotate(0);opacity:1}}
+.gl{transform-box:fill-box;transform-origin:center;animation:pu 2.4s ease-in-out infinite alternate;transition:opacity .6s}
+@keyframes pu{to{transform:scale(1.18)}}
+.stm{opacity:0}
+.open .stm{animation:fadein 1s 4.5s forwards}
+.cake{display:block;margin:6px auto 0;width:min(72vw,280px);height:auto;overflow:visible;opacity:0;-webkit-tap-highlight-color:transparent}
+.open .cake{animation:fadein 1.2s 4.2s forwards}
+.c{cursor:pointer}
+.c:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.cf{opacity:0;transform:scale(0);transform-box:fill-box;transform-origin:50% 100%;transition:opacity .4s,transform .4s;filter:drop-shadow(0 0 8px #ffb02e)}
+.c.lit .cf{opacity:1;transform:scale(1);animation:fk .28s ease-in-out .4s infinite alternate}
+@keyframes fk{from{transform:scale(1,1) rotate(-3deg)}to{transform:scale(.92,1.1) rotate(3deg)}}
+.ring{fill:none;stroke:var(--gold);stroke-width:2;animation:ring 1.6s infinite}
+@keyframes ring{from{r:7px;opacity:1}to{r:19px;opacity:0}}
+.c.lit .ring{display:none}
+.out .c.lit .cf{animation:none;opacity:0;transform:scale(.1)}
+.out .gl{opacity:0}
+.sm{opacity:0}
+.out .sm{animation:sm 2.4s ease-out forwards}
+@keyframes sm{0%{opacity:.7;transform:translateY(0)}100%{opacity:0;transform:translateY(-40px)}}
+.ctl{opacity:0;margin-top:20px}
+.open .ctl{animation:fadein 1.2s 5.2s forwards}
+.hint{margin:0 0 20px;color:var(--soft);font-size:1.05rem;line-height:1.8;min-height:3.6em}
+
+.letter{display:none;margin-top:56px;padding:34px 26px 26px;border:1px solid var(--edge);border-radius:28px;background:rgba(255,255,255,.06);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);text-align:left;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.letter.show{display:block}
+.letter>*{opacity:0}
+.letter.show>*{animation:fadein 1.1s forwards;animation-delay:calc(var(--n)*1.15s + .4s)}
+.letter h2{font-size:1.7rem;font-weight:600;margin:0 0 .6em;color:var(--rose)}
+.letter p{margin:0 0 1.2em;line-height:2.05;font-size:1.08rem}
+.letter .sg{text-align:right;color:var(--gold);font-weight:600;margin:0}
+
+.q{display:none;margin-top:60px;opacity:0}
+.qq{font-size:1.45rem;font-weight:600;line-height:1.75;margin:0 0 1.2em}
+.qb{position:relative;display:flex;flex-wrap:wrap;gap:18px;justify-content:center;align-items:center;min-height:150px}
+.yes{transition:transform .35s cubic-bezier(.2,.9,.3,1.3)}
+.no{font:500 1rem "Noto Serif Bengali",Georgia,serif;color:var(--soft);background:rgba(255,255,255,.08);border:1px solid var(--edge);border-radius:999px;padding:12px 24px;cursor:pointer;transition:transform .45s cubic-bezier(.2,.9,.3,1.2)}
+.no:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.q.show{display:block;animation:fadein 1.4s 6.9s forwards}
+.big{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:700;font-size:clamp(2.3rem,11vw,3.8rem);line-height:1.15;margin:0 0 .4em}
+.big i{font-style:normal;display:inline-block;color:var(--rose);animation:hb 1.4s ease-in-out infinite}
+.ov{position:fixed;inset:0;z-index:15;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(env(safe-area-inset-top,0px) + 24px) 26px calc(env(safe-area-inset-bottom,0px) + 24px);text-align:center;background:rgba(7,13,31,.93);visibility:hidden;opacity:0;transition:opacity 1s,visibility 1s;overflow:auto}
+.ov.on{visibility:visible;opacity:1}
+.ov>*{max-width:22em;opacity:0}
+.ov.on>*{animation:fadein 1.1s forwards;animation-delay:calc(var(--n)*1s + .5s)}
+.ov p{margin:0 0 1.1em;line-height:2;font-size:1.1rem}
+.ov .h{font-size:1.8rem;font-weight:600;color:var(--rose);margin-bottom:.5em}
+.ov .big{margin:.1em 0 .4em}
+.ov .btn{margin-top:.6em}
+#yesp>:first-child{margin-top:auto}
+.ov .sig{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:700;font-size:2.4rem;color:var(--gold);margin-top:.2em;text-shadow:0 0 24px rgba(255,213,107,.45)}
+.ov .sig i{font-style:normal;display:inline-block;color:var(--rose);margin:0 .12em;animation:hb 1.4s ease-in-out infinite}
+
+.ov p{margin:0 0 .9em;line-height:1.85;font-size:1.02rem}
+.ov .sig{font-size:2rem}
+.snd{position:fixed;left:14px;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);z-index:30;width:42px;height:42px;border-radius:50%;border:1px solid var(--edge);background:rgba(255,255,255,.1);color:var(--cream);font-size:1.1rem;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .6s}
+.snd.on{opacity:1;visibility:visible}
+.wl{display:flex;gap:8px;align-items:center;width:min(88vw,340px);margin-top:1.1em}
+.wl input{flex:1;min-width:0;font:400 1rem "Noto Serif Bengali",Georgia,serif;color:var(--cream);background:rgba(255,255,255,.08);border:1px solid var(--edge);border-radius:999px;padding:12px 16px;outline:none}
+.wl input:focus{border-color:var(--gold)}
+.ov .wl .btn{margin:0;padding:12px 18px;white-space:nowrap}
+.lan{position:fixed;z-index:25;bottom:-150px;width:104px;pointer-events:none;text-align:center;animation:fly 14s ease-in forwards}
+.lan b{display:block;font-weight:500;font-size:.82rem;line-height:1.45;color:#4a2300;padding:22px 10px 16px;border-radius:14px 14px 22px 22px;background:linear-gradient(180deg,#ffd56b,#ff9a4d);box-shadow:0 0 40px 12px rgba(255,170,70,.55);word-break:break-word}
+@keyframes fly{0%{transform:translate(0,0) rotate(-3deg);opacity:0}8%{opacity:1}50%{transform:translate(18px,-55vh) rotate(3deg)}100%{transform:translate(-14px,-125vh) rotate(-3deg);opacity:0}}
+.ex{display:none;margin-top:60px;opacity:0}
+.ex.show{display:block;animation:fadein 1.4s 6.4s forwards}
+.ex h3{margin:0 0 1em;font-size:1.3rem;font-weight:600;line-height:1.75}
+.gr{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cd{font:500 .98rem/1.6 "Noto Serif Bengali",Georgia,serif;color:var(--cream);background:rgba(255,255,255,.08);border:1px solid var(--edge);border-radius:20px;padding:14px 10px;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.cd:active{transform:scale(.96)}
+.cd:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.cd.wide{grid-column:1/-1}
+.cd.secret{border-style:dashed;border-color:var(--rose)}
+#hug{touch-action:none;background:linear-gradient(90deg,rgba(255,143,176,.45),rgba(255,143,176,.45)) 0 0/0% 100% no-repeat,rgba(255,255,255,.08)}
+#hug.hold{background-size:100% 100%,auto;transition:background-size 2s linear}
+.say{min-height:4em;margin:18px 0 0;line-height:1.9;font-size:1.08rem;color:#ffd0e0}
+#trick{z-index:18;background:#02040a;transition:opacity 1s,visibility 1s,background 2s}
+#trick~.snd,.snd{z-index:30}
+#tx{min-height:8em;display:flex;align-items:center;justify-content:center;font-size:1.3rem;line-height:2;margin:0;opacity:1;animation:none;transition:opacity .7s}
+#trick #tb{animation:none;opacity:0;visibility:hidden;transition:opacity 1s,visibility 1s}
+#trick #tb.go{opacity:1;visibility:visible}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body class="lock">
+<div class="bg"></div><div class="stars" id="st"></div><div class="moon"></div>
+<svg class="hills" viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 58C60 28 110 40 170 56S300 80 400 38V100H0Z" fill="#0a1830"/><path d="M0 80C80 55 150 70 220 78S340 70 400 62V100H0Z" fill="#060e1e"/></svg>
+<canvas id="fx"></canvas>
+<button class="snd" id="snd" aria-label="Music on or off">🔊</button>
+
+<section id="gate">
+  <svg class="bud" viewBox="0 0 120 160" aria-hidden="true">
+    <defs><linearGradient id="bg1" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff9fbd"/><stop offset="1" stop-color="#fff3f7"/></linearGradient></defs>
+    <path d="M60 156C28 118 36 52 60 12C84 52 92 118 60 156Z" fill="url(#bg1)"/>
+    <path d="M60 156C14 128 20 72 46 30C42 84 52 124 60 156Z" fill="#ffc6d8" opacity=".9"/>
+    <path d="M60 156C106 128 100 72 74 30C78 84 68 124 60 156Z" fill="#ffd9e5" opacity=".9"/>
+  </svg>
+  <p>লিলি, তোমার জন্য একটা ছোট্ট বাগান বানিয়েছি 🌙</p>
+  <button class="btn" id="open">ফুল ফুটিয়ে দাও 🌷</button>
+</section>
+
+<main>
+  <h1 class="t" id="ttl" aria-label="Happy Birthday"></h1>
+  <div class="nm" id="nm">Lili</div>
+  <p class="dt">২৭ নভেম্বর, শুধু তোমার দিন.. ‍আজকের দিনটা তোমার.. দেখো আজ আকাশ ও তোমার তাই কত সুন্দর চাঁদ উঠেছে </p>
+
+  <div id="cw">
+    <svg class="lily" id="lily" viewBox="-110 -110 220 220" role="img" aria-label="A blooming lily with a glowing flame">
+      <defs>
+        <linearGradient id="pg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffa9c3"/><stop offset=".5" stop-color="#ffe3ec"/><stop offset="1" stop-color="#fffaf4"/></linearGradient>
+        <radialGradient id="gl"><stop offset="0" stop-color="#ffd56b" stop-opacity=".9"/><stop offset="1" stop-color="#ffd56b" stop-opacity="0"/></radialGradient>
+        <g id="pL"><path d="M0 0C-20-18-22-58 0-92C22-58 20-18 0 0Z" fill="url(#pg)" stroke="#ffc4d6" stroke-width=".6"/><path d="M0-4V-62" stroke="#ff9fbd" stroke-width="1.3" fill="none" opacity=".65"/></g>
+        <g id="pS"><path d="M0 0C-17-16-19-50 0-78C19-50 17-16 0 0Z" fill="url(#pg)" stroke="#ffc4d6" stroke-width=".6"/><path d="M0-4V-52" stroke="#ff9fbd" stroke-width="1.3" fill="none" opacity=".65"/></g>
+      </defs>
+      <circle class="gl" r="64" fill="url(#gl)"/>
+      <g transform="rotate(0)"><g class="pt" style="--d:0s"><use href="#pL"/></g></g>
+      <g transform="rotate(120)"><g class="pt" style="--d:.15s"><use href="#pL"/></g></g>
+      <g transform="rotate(240)"><g class="pt" style="--d:.3s"><use href="#pL"/></g></g>
+      <g transform="rotate(60)"><g class="pt" style="--d:.5s"><use href="#pS"/></g></g>
+      <g transform="rotate(180)"><g class="pt" style="--d:.65s"><use href="#pS"/></g></g>
+      <g transform="rotate(300)"><g class="pt" style="--d:.8s"><use href="#pS"/></g></g>
+      <g class="stm">
+        <path d="M0 0L-14-30M0 0L0-34M0 0L14-30M0 0L-25-14M0 0L25-14" stroke="#e9a14a" stroke-width="2" stroke-linecap="round" fill="none"/>
+        <g fill="#ffb02e"><circle cx="-14" cy="-30" r="3.5"/><circle cx="0" cy="-34" r="3.5"/><circle cx="14" cy="-30" r="3.5"/><circle cx="-25" cy="-14" r="3.5"/><circle cx="25" cy="-14" r="3.5"/></g>
+      </g>
+    </svg>
+    <svg class="cake" id="cake" viewBox="0 25 240 205" role="group" aria-label="জন্মদিনের কেক">
+      <ellipse cx="120" cy="214" rx="108" ry="12" fill="#b9c3e0" opacity=".35"/>
+      <rect x="30" y="150" width="180" height="62" rx="14" fill="#b9578a"/>
+      <rect x="55" y="105" width="130" height="50" rx="12" fill="#ff9fbd"/>
+      <path d="M55 116q13 16 26 0t26 0 26 0 26 0 26 0v-9H55z" fill="#fff3f7"/>
+      <path d="M30 161q15 18 30 0t30 0 30 0 30 0 30 0 30 0v-10H30z" fill="#fff3f7"/>
+      <g class="c" tabindex="0" role="button" aria-label="মোমবাতি জ্বালাও"><rect x="80" y="70" width="10" height="36" rx="3" fill="#b9c3e0"/><g class="cf"><path d="M85 46c8 10 7 18 0 22-7-4-8-12 0-22z" fill="#ffb02e"/><path d="M85 56c3 4 3 9 0 10-3-1-3-6 0-10z" fill="#fff3b0"/></g><circle class="ring" cx="85" cy="58" r="10"/><circle class="sm" cx="85" cy="60" r="3" fill="#b9c3e0"/><rect x="68" y="34" width="34" height="74" fill="transparent"/></g>
+      <g class="c" tabindex="0" role="button" aria-label="মোমবাতি জ্বালাও"><rect x="115" y="70" width="10" height="36" rx="3" fill="#ffd56b"/><g class="cf"><path d="M120 46c8 10 7 18 0 22-7-4-8-12 0-22z" fill="#ffb02e"/><path d="M120 56c3 4 3 9 0 10-3-1-3-6 0-10z" fill="#fff3b0"/></g><circle class="ring" cx="120" cy="58" r="10"/><circle class="sm" cx="120" cy="60" r="3" fill="#b9c3e0"/><rect x="103" y="34" width="34" height="74" fill="transparent"/></g>
+      <g class="c" tabindex="0" role="button" aria-label="মোমবাতি জ্বালাও"><rect x="150" y="70" width="10" height="36" rx="3" fill="#ffd0e0"/><g class="cf"><path d="M155 46c8 10 7 18 0 22-7-4-8-12 0-22z" fill="#ffb02e"/><path d="M155 56c3 4 3 9 0 10-3-1-3-6 0-10z" fill="#fff3b0"/></g><circle class="ring" cx="155" cy="58" r="10"/><circle class="sm" cx="155" cy="60" r="3" fill="#b9c3e0"/><rect x="138" y="34" width="34" height="74" fill="transparent"/></g>
+    </svg>
+    <div class="ctl">
+      <p class="hint" id="hint">মোমবাতিগুলো জ্বালিয়ে দাও ✨ প্রতিটার ওপর ট্যাপ করো</p>
+      <button class="btn" id="wish" hidden>ফুঁ দাও 🌬️</button>
+    </div>
+  </div>
+
+  <article class="letter" id="letter">
+    <h2 style="--n:0">প্রিয় লিলি,</h2>
+    <p style="--n:1">২৭ নভেম্বর। ক্যালেন্ডারে হয়তো একটা সাধারণ তারিখ, কিন্তু আমার কাছে বছরের সবচেয়ে সুন্দর দিন। কারণ এই দিনেই তুমি পৃথিবীতে এসেছিলে। শুভ জন্মদিন, লিলি।</p>
+    <p style="--n:2">আমি তোমাকে অনেক অনেক ভালোবাসি, লিলি। কথায় বলে বোঝানো যায় না, তাই চুপচাপ এই ছোট্ট বাগানটা বানালাম, শুধু তোমার জন্য।</p>
+    <p style="--n:3">আজ তোমার দিন, তবু আমার মনেও একটা ছোট্ট চাওয়া আছে। আমার কাছে সবচেয়ে দামি উপহার তুমি নিজে। তোমাকে একটু ভালোবাসা অধিকার, একটু যত্ন আর তোমার পাশে থাকার একটু সুযোগ, এটুকুই।</p>
+    <p style="--n:4">সারাজীবনের জন্য আমি তোমাকেই চাই। তোমার পাশে হাঁটতে চাই, তোমার হাসির কারণ হতে চাই, আর তোমার কঠিন সময়ে তোমার হাতটা শক্ত করে ধরে থাকতে চাই হোক সেটা Friend হয়ে।।</p>
+    
+    <p class="sg" style="--n:5">--- নাহিন ❤️</p>
+  </article>
+
+  <section class="ex" id="ex">
+    <h3>তোমার জন্য আরও কিছু লুকিয়ে রেখেছি ✨</h3>
+    <div class="gr">
+      <button class="cd" id="why">💌<br>কেন তোমাকে ভালোবাসি</button>
+      <button class="cd" id="prom">🤝<br>আমার একটা কথা দেওয়া</button>
+      <button class="cd" id="hug">🤗<br>চেপে ধরে রাখো</button>
+      <button class="cd" id="shower">🌸<br>ফুলের বৃষ্টি</button>
+      <button class="cd wide secret" id="dont"> এখানে আবার কি?? দেখবে নাকি???</button>
+    </div>
+    <p class="say" id="say" aria-live="polite"></p>
+  </section>
+
+  <section class="q" id="q">
+    <p class="qq">লিলি, তুমিও কি সারাজীবনের জন্য আমার হবে? 💖</p>
+    <div class="qb" id="qb"><button class="btn yes" id="yes">হ্যাঁ, আমি তোমারই 💖</button><button class="no" id="no">না 🙈</button></div>
+    
+  </section>
+</main>
+
+<div class="ov" id="yesp">
+  <div class="big" style="--n:0">Thank you, Lili <i>♥</i></div>
+  <p style="--n:1">আজ আমি আমার সবচেয়ে সুন্দর উপহারটা পেয়ে গেলাম, সেটা তুমি।</p>
+  <p style="--n:2">আমি কথা দিচ্ছি, তোমাকে সবসময় আমার করে রাখবো, যত্নে রাখব, আর যা-ই হোক তোমার পাশে থাকব।</p>
+  <div class="big" style="--n:3">Happy Birthday, my forever</div>
+  <div class="sig" style="--n:4">Nahin <i>♥</i> Lili</div>
+  <div class="wl" style="--n:5"><input id="wi" maxlength="60" placeholder="তোমার একটা ইচ্ছে লিখো 🏮" autocomplete="off"><button class="btn" id="wb">ওড়াও ✨</button></div>
+</div>
+<div class="ov" id="softp">
+  <p class="h" style="--n:0">ঠিক আছে, লিলি 🤍</p>
+  <p style="--n:1">তোমার মনের কথাটাই আমার কাছে সবচেয়ে দামি। ভালোবাসতে হবে আমার হতে হবেনা but ami tumke chara valo takte parbona tai tumr kace takte cai hoi seta friend hoiye । তুমি আমার কাছে সবসময় অনেক প্রিয় একজন থাকবে।</p>
+  <p style="--n:2">জন্মদিনের অনেক অনেক শুভেচ্ছা 🌷</p>
+  <button class="btn" id="back" style="--n:3">ফিরে যাই</button>
+</div>
+
+<div class="ov" id="trick">
+  <p id="tx" aria-live="polite"></p>
+  <button class="btn" id="tb">আমার বাগানে ফিরে যাই 🌷</button>
+</div>
+
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)},i,k;
+  var st=$('st');
+  for(i=0;i<70;i++){var e=document.createElement('i'),z=1+Math.random()*1.6;e.style.cssText='left:'+Math.random()*100+'%;top:'+Math.random()*72+'%;width:'+z+'px;height:'+z+'px;animation-delay:'+(-Math.random()*3)+'s;animation-duration:'+(2+Math.random()*3)+'s';st.appendChild(e)}
+
+  var ttl=$('ttl'),n=0;
+  ['Happy','Birthday'].forEach(function(w){
+    var d=document.createElement('span');d.className='w';
+    w.split('').forEach(function(ch){var s=document.createElement('span');s.className='l';s.textContent=ch;s.style.setProperty('--i',n++);d.appendChild(s)});
+    ttl.appendChild(d);
+  });
+
+  var cv=$('fx'),cx=cv.getContext('2d'),W,H,dpr=Math.min(window.devicePixelRatio||1,2),P=[],F=[],G=[];
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches,PC=['#ffd0e0','#fff3f7','#ff9fbd','#ffe29a'];
+  function size(){W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0)}
+  addEventListener('resize',size);size();
+  for(i=0;i<20;i++)F.push({x:Math.random()*W,y:Math.random()*H,ph:Math.random()*6.28,sp:.01+Math.random()*.015,r:1.4+Math.random()*1.8});
+  function petals(x,y,m){for(var j=0;j<m;j++){var a=Math.random()*6.28,v=1+Math.random()*5;P.push({t:'p',x:x,y:y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-3,s:5+Math.random()*6,r:Math.random()*6,vr:(Math.random()-.5)*.12,ph:Math.random()*6.28,c:PC[j%4],g:.07})}}
+  function rain(m){for(var j=0;j<m;j++)setTimeout(function(){P.push({t:'p',x:Math.random()*W,y:-20,vx:0,vy:.8+Math.random()*1.2,s:5+Math.random()*6,r:Math.random()*6,vr:(Math.random()-.5)*.1,ph:Math.random()*6.28,c:PC[Math.floor(Math.random()*4)],g:0})},j*60)}
+  function sparks(x,y,m){for(var j=0;j<m;j++){var a=Math.random()*6.28,v=1+Math.random()*4;P.push({t:'s',x:x,y:y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,a:1,s:1.5+Math.random()*2})}}
+  function loop(){
+    cx.clearRect(0,0,W,H);
+    cx.shadowColor='#ffd56b';cx.shadowBlur=12;cx.fillStyle='#ffe8a0';
+    for(k=0;k<F.length;k++){
+      var f=F[k];
+      if(!reduce){f.ph+=f.sp;f.x+=Math.cos(f.ph*.6)*.35;f.y+=Math.sin(f.ph)*.3-.05;if(f.y<-10)f.y=H+10;if(f.x<-10)f.x=W+10;if(f.x>W+10)f.x=-10}
+      cx.globalAlpha=.25+.75*Math.abs(Math.sin(f.ph*2));cx.beginPath();cx.arc(f.x,f.y,f.r,0,6.28);cx.fill();
+    }
+    for(k=0;k<G.length;k++){var g=G[k];if(g.d>0){g.d--;continue}g.x+=(g.tx-g.x)*.04;g.y+=(g.ty-g.y)*.04;g.ph+=.05;var near=Math.abs(g.tx-g.x)+Math.abs(g.ty-g.y)<3;cx.globalAlpha=near?.6+.4*Math.sin(g.ph):.9;cx.beginPath();cx.arc(g.x,g.y,near?g.r:g.r*1.2,0,6.28);cx.fill()}
+    cx.shadowBlur=0;
+    for(k=P.length-1;k>=0;k--){
+      var p=P[k];
+      if(p.t==='p'){
+        p.vy=Math.min(p.vy+p.g,2.4);p.vx*=.992;p.ph+=.04;p.x+=p.vx+Math.sin(p.ph)*.6;p.y+=p.vy;p.r+=p.vr;
+        if(p.y>H+30){P.splice(k,1);continue}
+        cx.save();cx.globalAlpha=.92;cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.beginPath();cx.ellipse(0,0,p.s*.45,p.s,0,0,6.28);cx.fill();cx.restore();
+      }else{
+        p.x+=p.vx;p.y+=p.vy;p.vx*=.97;p.vy*=.97;p.a-=.016;
+        if(p.a<=0){P.splice(k,1);continue}
+        cx.globalAlpha=p.a;cx.fillStyle='#ffe8a0';cx.beginPath();cx.arc(p.x,p.y,p.s,0,6.28);cx.fill();
+      }
+    }
+    cx.globalAlpha=1;requestAnimationFrame(loop);
+  }
+  requestAnimationFrame(loop);
+
+  var gate=$('gate'),cw=$('cw'),hint=$('hint'),wish=$('wish'),letter=$('letter'),q=$('q'),out=false;
+  var ac=null,mg=null,muted=false,played=false,snd=$('snd');
+  function tone(f,t,d){[[f,'triangle',.16],[f*2,'sine',.05]].forEach(function(o){var os=ac.createOscillator(),g=ac.createGain(),e=t+d*2.2+.3;os.type=o[1];os.frequency.value=o[0];g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(o[2],t+.012);g.gain.exponentialRampToValueAtTime(.0001,e);os.connect(g);g.connect(mg);os.start(t);os.stop(e+.1)})}
+  function box(){
+    if(played)return;
+    try{
+      var AC=window.AudioContext||window.webkitAudioContext;ac=new AC();mg=ac.createGain();mg.gain.value=muted?0:1;mg.connect(ac.destination);if(ac.state==='suspended')ac.resume();
+      var N=[[392,.75],[392,.25],[440,1],[392,1],[523.25,1],[493.88,2],[392,.75],[392,.25],[440,1],[392,1],[587.33,1],[523.25,2],[392,.75],[392,.25],[783.99,1],[659.25,1],[523.25,1],[493.88,1],[440,1],[698.46,.75],[698.46,.25],[659.25,1],[523.25,1],[587.33,1],[523.25,2]],t=ac.currentTime+.25,b=.58;
+      N.forEach(function(n){tone(n[0],t,n[1]*b);t+=n[1]*b});
+      played=true;
+    }catch(e){}
+  }
+  snd.onclick=function(){muted=!muted;if(mg)mg.gain.value=muted?0:1;snd.textContent=muted?'🔇':'🔊'};
+  function mid(){var r=$('lily').getBoundingClientRect();return[r.left+r.width/2,r.top+r.height/2]}
+  $('open').onclick=function(){
+    document.body.classList.remove('lock');document.body.classList.add('open');gate.classList.add('gone');
+    setTimeout(function(){var c=mid();sparks(c[0],c[1],45);rain(16)},3600);
+  };
+  function toggle(){
+    out=!out;cw.classList.toggle('out',out);
+    wish.textContent=out?'আবার জ্বালাও 🕯️':'ফুঁ দাও 🌬️';
+    hint.textContent=out?'তোমার ইচ্ছেটা পূরণ হবেই 💖':'আরেকটা ইচ্ছে করো, তারপর আবার ফুঁ দাও';
+    if(out){
+      box();snd.classList.add('on');var c=mid();petals(c[0],c[1],55);sparks(c[0],c[1],30);rain(50);
+      if(!letter.classList.contains('show')){
+        letter.classList.add('show');$('ex').classList.add('show');q.classList.add('show');
+        setTimeout(function(){letter.scrollIntoView({behavior:'smooth',block:'start'})},1400);
+      }
+    }
+  }
+  wish.onclick=toggle;
+  var lit=0;
+  [].forEach.call(document.querySelectorAll('.c'),function(c){
+    function f(){
+      if(c.classList.contains('lit'))return;
+      c.classList.add('lit');var r=c.querySelector('.ring').parentNode.getBoundingClientRect();sparks(r.left+r.width/2,r.top+r.height*.3,16);
+      if(++lit===3){hint.textContent='এবার চোখ বন্ধ করে মনে মনে একটা ইচ্ছে করো, তারপর ফুঁ দাও';wish.hidden=false}
+    }
+    c.onclick=function(){f();c.blur()};c.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}};
+  });
+  var yes=$('yes'),no=$('no'),yp=$('yesp'),sp=$('softp'),cnt=0,msg=['না 🙈','একটু ভেবে দেখো 🥺','সত্যিই? 🥹','আচ্ছা, তোমার ইচ্ছে 🤍'];
+  function dodge(){
+    if(cnt>=3)return false;
+    cnt++;no.textContent=msg[cnt];
+    var w=Math.min($('qb').clientWidth/2-70,110);
+    no.style.transform='translate('+((Math.random()-.5)*2*w)+'px,'+((Math.random()-.5)*110)+'px)';
+    yes.style.transform='scale('+(1+cnt*.1)+')';
+    return true;
+  }
+  no.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')dodge()});
+  no.onclick=function(){if(dodge())return;sp.classList.add('on')};
+  function heartFly(){
+    var top=$('yesp').firstElementChild.getBoundingClientRect().top,yt=40,yb=top-26,s=Math.min((yb-yt)/29,W*.019);
+    if(s<2.5)s=2.5;
+    var cy=yt+12*s+Math.max(0,(yb-yt-29*s)/2);
+    G.length=0;
+    for(var j=0;j<110;j++){
+      var t=j/110*6.2832,hx=16*Math.pow(Math.sin(t),3),hy=13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t);
+      G.push({x:Math.random()*W,y:-20-Math.random()*H*.6,tx:W/2+hx*s,ty:cy-hy*s,ph:Math.random()*6.28,r:1.5+Math.random()*1.5,d:Math.floor(Math.random()*150)});
+    }
+  }
+  yes.onclick=function(){
+    yp.classList.add('on');setTimeout(heartFly,500);petals(W/2,H*.4,70);sparks(W/2,H*.4,40);rain(70);
+    setTimeout(function(){petals(W*.2,H*.5,40);petals(W*.8,H*.5,40)},700);
+  };
+  var say=$('say');
+  function cycle(id,list){var j=0;$(id).onclick=function(){say.textContent=list[j++%list.length];var r=this.getBoundingClientRect();sparks(r.left+r.width/2,r.top+r.height/2,18)}}
+  cycle('why',['কারণ তুমি তুমিই। এর চেয়ে বড় কারণ আমার লাগে না 🌷','কারণ তোমার কথা ভাবলেই মনটা ভালো হয়ে যায় 😊','কারণ তোমার হাসিটা আমার সবচেয়ে প্রিয় ✨','কারণ তোমার পাশে নিজেকে আপন লাগে 🤍','আরও অনেক কারণ আছে, সব বলতে সারাজীবন লাগবে 💖']);
+  cycle('prom',['তোমার কথা মন দিয়ে শুনব 🤍','রাগ হলেও tumke lagbe amr 🌿','তোমার স্বপ্নগুলোর পাশে থাকব ⭐','প্রতিটা জন্মদিনে তোমাকে বিশেষ অনুভব করাতে চাই 🎂']);
+  $('shower').onclick=function(){rain(60);say.textContent='সব ফুল আজ তোমার জন্য 🌸'};
+  var hg=$('hug'),ht=null;
+  function hs(e){if(ht)return;if(e)e.preventDefault();hg.classList.add('hold');say.textContent='ধরে রাখো... 🤗';ht=setTimeout(function(){say.textContent='এই নাও, দূর থেকে অনেক শক্ত করে একটা জড়িয়ে ধরা 🫂💖';var r=hg.getBoundingClientRect();petals(r.left+r.width/2,r.top,45);sparks(r.left+r.width/2,r.top,30)},2000)}
+  function he(){if(!ht)return;clearTimeout(ht);ht=null;hg.classList.remove('hold');if(say.textContent.indexOf('ধরে রাখো')===0)say.textContent='আরেকটু বেশিক্ষণ ধরে রাখো 🥺'}
+  hg.addEventListener('pointerdown',hs);
+  ['pointerup','pointerleave','pointercancel','blur','keyup'].forEach(function(n){hg.addEventListener(n,he)});
+  hg.addEventListener('keydown',function(e){if(e.key===' '||e.key==='Enter')hs(e)});
+  hg.addEventListener('contextmenu',function(e){e.preventDefault()});
+
+  var tr=$('trick'),tx=$('tx'),tb=$('tb'),TT=[];
+  var lines=[[0,'🥺'],[200,'বাগানের আলোগুলো নিভে যাচ্ছে...'],[6800,'ভাবো তো, যদি এই দিনটাই না আসত...'],[10800,'যদি ২৭ নভেম্বরে তুমি না জন্মাতে...'],[14800,'তাহলে আমার পৃথিবীটা এমনই অন্ধকার থাকত।'],[19300,'কিন্তু তুমি এসেছ, লিলি 🤍'],[23300,'তাই আমার সব আলো আবার জ্বলে উঠল ✨<br>তোমাকে অনেক ভালোবাসি।']];
+  $('dont').onclick=function(){
+    TT.forEach(clearTimeout);TT=[];P.length=0;tb.classList.remove('go');tx.innerHTML='';tr.classList.add('on');document.body.classList.add('lock');
+    if(mg&&!muted)mg.gain.setTargetAtTime(.25,ac.currentTime,.5);
+    lines.forEach(function(l,j){
+      TT.push(setTimeout(function(){tx.style.opacity=0},Math.max(0,l[0]-700)));
+      TT.push(setTimeout(function(){
+        tx.innerHTML=l[1];tx.style.opacity=1;
+        if(j===5){tr.style.background='#281030';heart();if(mg&&!muted)mg.gain.setTargetAtTime(1,ac.currentTime,.5)}
+        if(j===6){rain(60);TT.push(setTimeout(function(){tb.classList.add('go')},1500))}
+      },l[0]+100));
+    });
+  };
+  function heart(){petals(W/2,H*.45,60);sparks(W/2,H*.45,50)}
+  tb.onclick=function(){tr.classList.remove('on');tr.style.background='';document.body.classList.remove('lock');G.length=0;say.textContent='ভয় পেয়েছিলে? তোমার বাগান কোথাও যাবে না 🤍'};
+  $('back').onclick=function(){sp.classList.remove('on')};
+  function lantern(){
+    var wi=$('wi'),v=wi.value.trim();if(!v)return;
+    var d=document.createElement('div'),b=document.createElement('b');d.className='lan';d.style.left=(8+Math.random()*Math.max(10,innerWidth-130))+'px';
+    b.textContent=v;d.appendChild(b);document.body.appendChild(d);
+    setTimeout(function(){d.remove()},14500);wi.value='';sparks(W/2,H*.8,25);
+  }
+  $('wb').onclick=lantern;
+  $('wi').addEventListener('keydown',function(e){if(e.key==='Enter')lantern()});
+  
+})();
+</script>
+</body>
+</html>
